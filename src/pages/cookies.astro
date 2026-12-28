@@ -1,0 +1,132 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="Cookie Policy | Pricely"
+  description="How Pricely uses cookies and similar technologies, including analytics and marketing categories you can control."
+>
+  <div class="min-h-screen flex flex-col">
+    <Header showBack />
+
+    <main class="flex-1 max-w-2xl mx-auto px-4 py-10 w-full">
+      <h1 class="font-display text-2xl sm:text-3xl font-semibold text-ink mb-2">Cookie Policy</h1>
+      <p class="text-xs text-ink-soft/60 mb-8">Last Updated: December 2026</p>
+
+      <div class="space-y-8 text-sm text-ink-soft/80 leading-relaxed">
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">1. Overview</h2>
+          <p>
+            This Cookie Policy explains how Pricely, a product of PrintPro Strategies LLC, uses cookies and similar technologies on
+            <a href="https://www.pricely.ink" class="text-brand-navy underline underline-offset-2">https://www.pricely.ink</a>
+            and related pages. It works alongside our
+            <a href="/privacy" class="text-brand-navy underline underline-offset-2">Privacy Policy</a>.
+          </p>
+          <p>
+            You can change your choices anytime with the Cookie Settings control in the site footer, or by using the button below.
+          </p>
+          <button type="button" data-cookie-settings class="btn-secondary text-sm sm:text-sm px-5 py-2.5">
+            Cookie Settings
+          </button>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">2. What cookies are</h2>
+          <p>
+            Cookies are small text files stored on your device when you visit a website. Similar technologies include local storage, pixels, and scripts that help a site remember preferences or measure activity. Some cookies are essential. Others help with analytics or marketing and only run if you allow them.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">3. How we use Google Consent Mode</h2>
+          <p>
+            We load Google Tag Manager (<code class="text-ink">GTM-MFNLC5P5</code>) with Google Consent Mode v2. Before tags that need consent can store data, we set these defaults:
+          </p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><code class="text-ink">ad_storage</code>, <code class="text-ink">ad_user_data</code>, <code class="text-ink">ad_personalization</code>, and <code class="text-ink">analytics_storage</code> start as denied</li>
+            <li><code class="text-ink">functionality_storage</code> and <code class="text-ink">security_storage</code> start as granted</li>
+            <li>We wait briefly for your choice (<code class="text-ink">wait_for_update: 500</code>) and restore any saved preference from local storage on load</li>
+          </ul>
+          <p>
+            When you accept categories in our banner or preferences modal, we update Consent Mode so Google tags follow your decision.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">4. Cookie categories</h2>
+
+          <h3 class="text-sm font-semibold text-ink">Strictly Necessary</h3>
+          <p>
+            These are required for the site to work securely and for us to remember your cookie preferences. They cannot be turned off from our banner. Examples include security-related storage and the local storage entry that saves your consent choices (<code class="text-ink">pricely_cookie_consent</code>).
+          </p>
+
+          <h3 class="text-sm font-semibold text-ink">Analytics</h3>
+          <p>
+            If you allow analytics, Google Tag Manager may load measurement tags that help us understand traffic, page performance, and how people move through the site. These tools use storage such as <code class="text-ink">analytics_storage</code> under Consent Mode.
+          </p>
+
+          <h3 class="text-sm font-semibold text-ink">Marketing</h3>
+          <p>
+            If you allow marketing, Google Tag Manager may load advertising and measurement tags that support campaign reporting and personalization. These tools use storage such as <code class="text-ink">ad_storage</code>, <code class="text-ink">ad_user_data</code>, and <code class="text-ink">ad_personalization</code> under Consent Mode.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">5. Third parties involved</h2>
+          <p>Depending on your choices and which pages you visit, cookies or similar technologies may involve:</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong class="text-ink">Google Tag Manager / Google</strong> for tag delivery, analytics, and advertising measurement when consented</li>
+            <li><strong class="text-ink">Cloudflare</strong> for delivering the marketing site and related network protections</li>
+            <li><strong class="text-ink">Clerk</strong> on the application (app.pricely.ink) for authentication sessions</li>
+            <li><strong class="text-ink">Stripe</strong> on the application for payment flows</li>
+            <li><strong class="text-ink">UserJot</strong> when you open feedback, changelog, or roadmap links</li>
+          </ul>
+          <p>
+            Those providers may set their own cookies subject to their policies and, where applicable, your consent choices on our site.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">6. Managing your preferences</h2>
+          <p>You can:</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Use <strong class="text-ink">Accept All</strong>, <strong class="text-ink">Reject Non-Essential</strong>, or <strong class="text-ink">Customize</strong> on our consent banner</li>
+            <li>Reopen preferences anytime via Cookie Settings in the footer</li>
+            <li>Clear cookies and site data in your browser settings</li>
+          </ul>
+          <p>
+            If you reject or later disable analytics or marketing, we update Consent Mode so those categories stay denied. Essential cookies remain active.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">7. How long cookies last</h2>
+          <p>
+            Session cookies expire when you close your browser. Persistent cookies and local storage entries last for a set period or until you clear them. Your Pricely consent preference is stored in local storage until you clear site data or update your choice.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">8. Updates</h2>
+          <p>
+            We may update this Cookie Policy when our tools or practices change. The "Last Updated" date at the top will always reflect the latest version.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">9. Contact</h2>
+          <p>
+            Questions about cookies or privacy? Email
+            <a href="mailto:support@pricely.ink" class="text-brand-navy underline underline-offset-2">support@pricely.ink</a>.
+            More detail on personal data is in our
+            <a href="/privacy" class="text-brand-navy underline underline-offset-2">Privacy Policy</a>.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <Footer />
+  </div>
+</BaseLayout>

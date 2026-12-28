@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import CookieConsent from '../components/CookieConsent.astro';
 
 interface Props {
   title: string;
@@ -10,6 +11,8 @@ const {
   title,
   description = 'Pricely is a pricing calculator for screen printing, embroidery, DTF, and laser shops. Start free with 11 engines, or try Pro for 14 days with no credit card.',
 } = Astro.props;
+
+const GTM_ID = 'GTM-MFNLC5P5';
 ---
 
 <!doctype html>
@@ -26,9 +29,61 @@ const {
       rel="stylesheet"
     />
     <title>{title}</title>
+
+    <!-- Google Consent Mode v2 defaults (must run before GTM) -->
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        functionality_storage: 'granted',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+      try {
+        var saved = localStorage.getItem('pricely_cookie_consent');
+        if (saved) {
+          var prefs = JSON.parse(saved);
+          if (prefs && typeof prefs.analytics === 'boolean' && typeof prefs.marketing === 'boolean') {
+            gtag('consent', 'update', {
+              analytics_storage: prefs.analytics ? 'granted' : 'denied',
+              ad_storage: prefs.marketing ? 'granted' : 'denied',
+              ad_user_data: prefs.marketing ? 'granted' : 'denied',
+              ad_personalization: prefs.marketing ? 'granted' : 'denied',
+              functionality_storage: 'granted',
+              security_storage: 'granted'
+            });
+          }
+        }
+      } catch (e) {}
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script is:inline define:vars={{ GTM_ID }}>
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer',GTM_ID);
+    </script>
   </head>
   <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+        title="Google Tag Manager"
+      ></iframe>
+    </noscript>
+
     <slot />
+    <CookieConsent />
     <script>
       const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!prefersReduced) {
@@ -36,7 +91,7 @@ const {
         const io = new IntersectionObserver(
           (entries) => {
             for (const entry of entries) {
-              if (entry.isIntersecting) {
+              if (entry.target instanceof Element && entry.isIntersecting) {
                 entry.target.classList.add('is-visible');
                 io.unobserve(entry.target);
               }
