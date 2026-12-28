@@ -4,119 +4,181 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 ---
 
-<BaseLayout title="Privacy Policy — Pricely">
-  <div class="min-h-screen bg-white flex flex-col">
+<BaseLayout
+  title="Privacy Policy | Pricely"
+  description="How Pricely collects, uses, and protects your information. Includes Colorado Privacy Act, CCPA, and GDPR rights."
+>
+  <div class="min-h-screen flex flex-col">
     <Header showBack />
 
-    <main class="flex-1 max-w-2xl mx-auto px-4 py-10">
-      <h1 class="text-2xl font-bold mb-6">Privacy Policy</h1>
+    <main class="flex-1 max-w-2xl mx-auto px-4 py-10 w-full">
+      <h1 class="font-display text-2xl sm:text-3xl font-semibold text-ink mb-2">Privacy Policy</h1>
+      <p class="text-xs text-ink-soft/60 mb-8">Last Updated: December 2026</p>
 
-      <div class="prose prose-sm prose-gray max-w-none space-y-6 text-sm text-gray-700 leading-relaxed">
-        <p class="text-gray-500 text-xs">Last updated: March 2025</p>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">1. Introduction</h2>
+      <div class="space-y-8 text-sm text-ink-soft/80 leading-relaxed">
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">1. Who we are</h2>
           <p>
-            Pricely ("we", "our", or "us") is operated by PrintPro Strategies LLC. This Privacy Policy describes how we collect, use, and protect information when you use our web application at app.pricely.ink (the "Service"). By using the Service, you agree to the collection and use of information as described in this policy.
+            Pricely is a product of PrintPro Strategies LLC ("Pricely," "we," "us," or "our"). This Privacy Policy explains how we collect, use, share, and protect information when you visit
+            <a href="https://www.pricely.ink" class="text-brand-navy underline underline-offset-2">https://www.pricely.ink</a>
+            (the marketing site), use our web application at
+            <a href="https://app.pricely.ink" class="text-brand-navy underline underline-offset-2">https://app.pricely.ink</a>
+            (the "Service"), or otherwise interact with us.
           </p>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">2. Information We Collect</h2>
-          <h3 class="text-sm font-semibold text-gray-900">Account Information</h3>
           <p>
-            When you create an account through our authentication provider (Clerk), we may collect your name, email address, and profile information. Authentication is handled securely by Clerk — we do not store your password.
-          </p>
-          <h3 class="text-sm font-semibold text-gray-900">Usage Data</h3>
-          <p>
-            We collect information about how you interact with the Service, including pricing profiles you create, quotes you generate, and settings you configure. This data is stored securely and associated with your account.
-          </p>
-          <h3 class="text-sm font-semibold text-gray-900">AI Features</h3>
-          <p>
-            If you use our AI features (AI Chat Hub, AI Message Builder, AI Business Insights), your prompts and the context from your profiles and quotes may be sent to OpenAI for processing. We do not use your data to train AI models.
-          </p>
-          <h3 class="text-sm font-semibold text-gray-900">Payment Information</h3>
-          <p>
-            Subscription payments are processed through Stripe. We do not store your credit card details. Stripe's privacy policy governs the handling of your payment information.
-          </p>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">3. How We Use Your Information</h2>
-          <ul class="list-disc pl-5 space-y-1">
-            <li>To provide and maintain the Service</li>
-            <li>To manage your account and subscription</li>
-            <li>To process your pricing profiles and generate quotes</li>
-            <li>To power AI features with relevant context from your data</li>
-            <li>To send important service updates or billing notifications</li>
-            <li>To improve the Service and develop new features</li>
-          </ul>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">4. Data Storage and Security</h2>
-          <p>
-            Your data is stored securely using industry-standard practices. We use encrypted connections (HTTPS) for all data transmission. Account authentication is managed by Clerk, and payment processing is handled by Stripe — both are SOC 2 compliant service providers.
-          </p>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">5. Third-Party Services</h2>
-          <p>We use the following third-party services:</p>
-          <ul class="list-disc pl-5 space-y-1">
-            <li><strong>Clerk</strong> — Authentication and user management</li>
-            <li><strong>Stripe</strong> — Payment processing and subscription management</li>
-            <li><strong>OpenAI</strong> — AI-powered features (Pro AI plan only)</li>
-          </ul>
-          <p>
-            Each of these providers has their own privacy policy governing how they handle your data.
-          </p>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">6. Data Retention</h2>
-          <p>
-            We retain your data for as long as your account is active. If you delete your account, we will delete your associated data within 30 days, except where we are required to retain it for legal or billing purposes.
-          </p>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">7. Your Rights</h2>
-          <p>You have the right to:</p>
-          <ul class="list-disc pl-5 space-y-1">
-            <li>Access the personal data we hold about you</li>
-            <li>Request correction of inaccurate data</li>
-            <li>Request deletion of your account and data</li>
-            <li>Export your data in a portable format</li>
-          </ul>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">8. Cookies</h2>
-          <p>
-            We use essential cookies for authentication and session management. We do not use tracking or advertising cookies.
-          </p>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">9. Children's Privacy</h2>
-          <p>
-            The Service is not intended for users under the age of 13. We do not knowingly collect personal information from children.
-          </p>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">10. Changes to This Policy</h2>
-          <p>
-            We may update this Privacy Policy from time to time. We will notify you of any significant changes by posting a notice within the Service.
-          </p>
-        </section>
-
-        <section class="space-y-2">
-          <h2 class="text-base font-semibold text-gray-900">11. Contact Us</h2>
-          <p>
-            If you have any questions about this Privacy Policy, please contact us at{' '}
+            Questions? Email us at
             <a href="mailto:support@pricely.ink" class="text-brand-navy underline underline-offset-2">support@pricely.ink</a>.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">2. Information we collect</h2>
+
+          <h3 class="text-sm font-semibold text-ink">Account and profile information</h3>
+          <p>
+            When you create an account through our authentication provider (Clerk), we may collect your name, email address, and profile details associated with that account. Clerk handles sign-in securely. We do not store your password.
+          </p>
+
+          <h3 class="text-sm font-semibold text-ink">Service data</h3>
+          <p>
+            We collect information about how you use the Service, including pricing profiles you create, quotes you generate, customer records you add, and settings you configure. This data is tied to your account so the product works the way you expect.
+          </p>
+
+          <h3 class="text-sm font-semibold text-ink">Payment information</h3>
+          <p>
+            Subscription payments are processed by Stripe. We do not store your full credit card number. Stripe's privacy policy governs how payment details are handled.
+          </p>
+
+          <h3 class="text-sm font-semibold text-ink">AI feature inputs</h3>
+          <p>
+            If you use AI features (such as AI Chat Hub, AI Message Builder, or AI Business Insights on eligible plans), your prompts and relevant context from your profiles and quotes may be sent to OpenAI for processing. We do not use your data to train OpenAI models.
+          </p>
+
+          <h3 class="text-sm font-semibold text-ink">Communications</h3>
+          <p>
+            If you email us, leave product feedback (including through UserJot), or subscribe to updates, we collect the information you choose to send, such as your email address and message content.
+          </p>
+
+          <h3 class="text-sm font-semibold text-ink">Website and device information</h3>
+          <p>
+            When you visit our sites, we and our service providers may collect technical information such as IP address, browser type, device type, pages viewed, and approximate location derived from IP. Analytics and marketing tags only run when you allow those cookie categories. See our
+            <a href="/cookies" class="text-brand-navy underline underline-offset-2">Cookie Policy</a>
+            for details.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">3. How we use your information</h2>
+          <p>We use the information we collect to:</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Provide, maintain, and improve the Service and marketing site</li>
+            <li>Create and manage your account and subscription</li>
+            <li>Process payments and send billing-related notices</li>
+            <li>Power AI features with context you provide in the product</li>
+            <li>Respond to support requests and product feedback</li>
+            <li>Understand site usage and improve our marketing when you consent to analytics or marketing cookies</li>
+            <li>Detect, prevent, and address security or technical issues</li>
+            <li>Comply with legal obligations</li>
+          </ul>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">4. How we share information</h2>
+          <p>
+            We do not sell your personal information. We share information with trusted service providers who help us operate Pricely, including:
+          </p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong class="text-ink">Clerk</strong> for authentication and user management</li>
+            <li><strong class="text-ink">Stripe</strong> for payment processing and subscriptions</li>
+            <li><strong class="text-ink">OpenAI</strong> for AI-powered features on eligible plans</li>
+            <li><strong class="text-ink">Cloudflare</strong> for hosting and delivering www.pricely.ink (Cloudflare Pages) and related network services</li>
+            <li><strong class="text-ink">Google Tag Manager</strong> and related Google measurement tools for analytics and marketing tags, subject to your cookie preferences</li>
+            <li><strong class="text-ink">UserJot</strong> for product feedback, changelog, and roadmap</li>
+            <li><strong class="text-ink">Email and communication providers</strong> we use to send transactional or optional product messages</li>
+          </ul>
+          <p>
+            We may also share information if required by law, to protect our rights or users, or in connection with a merger, acquisition, or asset sale (in which case we will take reasonable steps to keep personal information protected).
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">5. Cookies and similar technologies</h2>
+          <p>
+            We use cookies and similar technologies for essential site function, and (with your permission) for analytics and marketing. Consent Mode keeps analytics and advertising storage denied until you opt in. You can manage preferences anytime via Cookie Settings in the footer or on our
+            <a href="/cookies" class="text-brand-navy underline underline-offset-2">Cookie Policy</a>
+            page.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">6. Data storage and security</h2>
+          <p>
+            We use HTTPS for data in transit and rely on reputable providers (including Clerk and Stripe, which maintain SOC 2 compliant programs) for authentication and payments. No method of transmission or storage is 100% secure, but we take reasonable technical and organizational measures to protect your information.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">7. Data retention</h2>
+          <p>
+            We keep your account and Service data while your account is active. If you delete your account, we delete associated personal data within 30 days, except where we must retain information for legal, tax, security, or billing reasons. Cookie preference records stored in your browser stay until you clear them or change preferences.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">8. Your privacy rights</h2>
+          <p>
+            Depending on where you live, you may have rights under laws such as the Colorado Privacy Act (CPA), the California Consumer Privacy Act as amended by the CPRA (CCPA), and the EU/UK General Data Protection Regulation (GDPR). Those rights can include:
+          </p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong class="text-ink">Access:</strong> ask what personal information we hold about you</li>
+            <li><strong class="text-ink">Correction:</strong> ask us to fix inaccurate information</li>
+            <li><strong class="text-ink">Deletion:</strong> ask us to delete personal information, subject to legal exceptions</li>
+            <li><strong class="text-ink">Portability:</strong> request a copy of your data in a portable format</li>
+            <li><strong class="text-ink">Opt out of sale/sharing or targeted advertising:</strong> we do not sell personal information. You can opt out of marketing cookies and related advertising measurement through Cookie Settings</li>
+            <li><strong class="text-ink">Restrict or object to processing:</strong> where applicable under GDPR or similar laws</li>
+            <li><strong class="text-ink">Withdraw consent:</strong> where we rely on consent (including cookies), you can withdraw it anytime</li>
+            <li><strong class="text-ink">Appeal:</strong> if we decline a request under the Colorado Privacy Act, you may appeal by replying to our decision email</li>
+          </ul>
+          <p>
+            To exercise these rights, email
+            <a href="mailto:support@pricely.ink" class="text-brand-navy underline underline-offset-2">support@pricely.ink</a>.
+            We may need to verify your identity before fulfilling a request. You will not be discriminated against for exercising privacy rights.
+          </p>
+          <p>
+            If you are in the EEA or UK and believe we have not handled your request properly, you may lodge a complaint with your local data protection authority.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">9. International transfers</h2>
+          <p>
+            Pricely is operated from the United States. If you access the Service from elsewhere, your information may be processed in the U.S. and other countries where our providers operate. Where required, we use appropriate safeguards for those transfers.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">10. Children's privacy</h2>
+          <p>
+            Pricely is built for business users. The Service is not directed to children under 16, and we do not knowingly collect personal information from children. If you believe a child has provided us information, contact us and we will take appropriate steps to delete it.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">11. Changes to this policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time. When we make material changes, we will update the "Last Updated" date above and, when appropriate, provide additional notice in the Service or by email. Continued use after an update means you acknowledge the revised policy.
+          </p>
+        </section>
+
+        <section class="space-y-3">
+          <h2 class="font-display text-base font-semibold text-ink">12. Contact us</h2>
+          <p>
+            PrintPro Strategies LLC<br />
+            Product: Pricely<br />
+            Website:
+            <a href="https://www.pricely.ink" class="text-brand-navy underline underline-offset-2">https://www.pricely.ink</a><br />
+            Email:
+            <a href="mailto:support@pricely.ink" class="text-brand-navy underline underline-offset-2">support@pricely.ink</a>
           </p>
         </section>
       </div>
